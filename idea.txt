@@ -1,0 +1,5 @@
+Freshers face significant difficulty in finding genuine and relevant job opportunities due to the fragmentation of job listings across multiple platforms, the presence of misleading or paid internship postings,
+and the lack of clarity around application timelines and required skills. Existing job portals prioritize volume and visibility over trust and relevance,causing users to waste time, miss deadlines, and apply blindly.
+
+J4 (Job For) aims to solve this problem by acting as a centralized, read-only job discovery platform for freshers that aggregates opportunities from multiple sources, filters out fake or promotional listings, 
+highlights required skills and deadlines, and helps users track applied and non-relevant jobs. The goal of J4 is not to post jobs, but to provide clarity, trust, and time-awareness in the job search process.
